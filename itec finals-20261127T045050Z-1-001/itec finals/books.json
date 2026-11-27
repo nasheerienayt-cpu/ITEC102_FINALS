@@ -1,0 +1,62 @@
+{
+  "B001": {
+    "title": "Noli Me Tangere",
+    "author": "Jose Rizal",
+    "genre": "Historical Fiction",
+    "shelf": "A1",
+    "description": "A novel exposing the abuses of Spanish friars in the Philippines.",
+    "distinctions": "Annotated Edition",
+    "status": "available",
+    "borrowed_by": null,
+    "borrowed_date": null,
+    "due_date": null
+  },
+  "B002": {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "shelf": "B1",
+    "description": "A young wizard discovers his magical heritage.",
+    "distinctions": "Illustrated Edition",
+    "status": "borrowed",
+    "borrowed_by": "jahrem",
+    "borrowed_date": "2026-11-27",
+    "due_date": "2026-12-11"
+  },
+  "B003": {
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "genre": "Thriller",
+    "shelf": "C1",
+    "description": "A psychological thriller about a woman who stops speaking.",
+    "distinctions": "Bestseller \u2014 2019",
+    "status": "borrowed",
+    "borrowed_by": "nasheerie",
+    "borrowed_date": "2026-11-27",
+    "due_date": "2026-12-04"
+  },
+  "B955": {
+    "title": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python314\\python.exe \"c:/Users/user/Downloads/itec finals-20261127T045050Z-1-001/itec finals/books_db.py\"",
+    "author": "",
+    "genre": "Uncategorized",
+    "shelf": "N/A",
+    "description": "No description",
+    "distinctions": "None",
+    "status": "available",
+    "borrowed_by": null,
+    "borrowed_date": null,
+    "due_date": null
+  },
+  "B731": {
+    "title": "book Math | Science",
+    "author": "ako",
+    "genre": "science",
+    "shelf": "A3",
+    "description": "Bookcontaining math and science concepts",
+    "distinctions": "None",
+    "status": "available",
+    "borrowed_by": null,
+    "borrowed_date": null,
+    "due_date": null
+  }
+}
